@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relevamiento de Hardware</title>
+</head>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relevamiento de Hardware</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 20px;
+        }
+
+        section{
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h1{
+            color: #0056b3;
+            text-align: center;
+            border-bottom: 3px solid #0056b3;
+            padding-bottom: 10px;
+        }
+
+        h2{
+            color: #198754;
+            background-color: #e9f7ef;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        strong{
+            color: #dc3545;
+        }
+
+        label{
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        select,
+        textarea{
+            width: 100%;
+            max-width: 500px;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button{
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        button:hover{
+            background-color: #003d82;
+        }
+    </style>
+</head>
+<body>
+
+
+    <section>
+        <h1>¿Qué es un relevamiento de hardware?</h1>
+
+        <p>
+            Imaginate que entrás a una casa y hacés una lista detallada de todo lo que hay:
+            cuántas sillas tenés, de qué material son, si la heladera enfría bien o si a la tele le falla el control remoto.
+        </p>
+
+        <p>
+            En informática, un relevamiento de hardware es exactamente eso, pero con la tecnología.
+            Es el proceso de hacer un inventario o una "radiografía" detallada de todos los componentes físicos
+            de una computadora o de toda la red de una empresa.
+        </p>
+
+        <h2>Su objetivo principal</h2>
+
+        <p>
+            El objetivo número uno es saber con precisión matemática qué tenés y cómo está funcionando.
+        </p>
+
+        <p>
+            No se trata solo de contar cuántas computadoras hay en una oficina, sino de conocer las "tripas"
+            de cada una para saber si todavía sirven para el trabajo diario, si quedaron obsoletas o si necesitan
+            un cambio urgente antes de que se rompan del todo.
+        </p>
+
+        <h2>¿Por qué es tan importante en la informática?</h2>
+
+        <p>
+            <strong>Evita gastos innecesarios:</strong> Si sabés exactamente qué tenés, no vas a comprar piezas de más.
+        </p>
+
+        <p>
+            <strong>Permite planificar actualizaciones:</strong> Te ayuda a ver el panorama completo para el futuro.
+        </p>
+    </section>
+
+    <form>
+
+
+        <section>
+            <h1>Datos del Cliente</h1>
+
+            <label for="cliente">Nombre del Cliente</label><br>
+            <input type="text" id="cliente" required><br>
+
+            <label for="fecha">Fecha de solicitud del pedido</label><br>
+            <input type="date" id="fecha" required><br>
+
+            <label for="equipo">Tipo de equipo</label><br>
+            <select id="equipo" required>
+                <option value="">Seleccione una opción</option>
+                <option>Laptop</option>
+                <option>Computadora de escritorio</option>
+            </select>
+        </section>
+
+
+        <section>
+            <h1>Componentes Principales</h1>
+
+            <h2>RAM</h2>
+            <input type="radio" name="ram"> Buen estado<br>
+            <input type="radio" name="ram"> Estado normal<br>
+            <input type="radio" name="ram"> Mal estado<br>
+            <input type="radio" name="ram"> Estado crítico<br>
+            <label>Información adicional sobre la RAM</label><br>
+            <textarea rows="4"></textarea>
+
+            <h2>CPU (Procesador)</h2>
+            <input type="radio" name="cpu"> Buen estado<br>
+            <input type="radio" name="cpu"> Estado normal<br>
+            <input type="radio" name="cpu"> Mal estado<br>
+            <input type="radio" name="cpu"> Estado crítico<br>
+            <label>Información adicional sobre el procesador</label><br>
+            <textarea rows="4"></textarea>
+
+            <h2>Placa Madre</h2>
+            <input type="radio" name="placa_madre"> Buen estado<br>
+            <input type="radio" name="placa_madre"> Estado normal<br>
+            <input type="radio" name="placa_madre"> Mal estado<br>
+            <input type="radio" name="placa_madre"> Estado crítico<br>
+            <label>Información adicional sobre la placa madre</label><br>
+            <textarea rows="4"></textarea>
+        </section>
+
+
+        <section>
+            <h1>Almacenamiento</h1>
+
+            <h2>Disco Duro</h2>
+            <input type="radio" name="disco_duro"> Buen estado<br>
+            <input type="radio" name="disco_duro"> Estado normal<br>
+            <input type="radio" name="disco_duro"> Mal estado<br>
+            <input type="radio" name="disco_duro"> Estado crítico<br>
+            <label>Información adicional sobre el disco duro</label><br>
+            <textarea rows="4"></textarea>
+        </section>
+
+        <section>
+            <h1>Componentes Adicionales</h1>
+
+            <h2>Placa de Video</h2>
+            <input type="radio" name="placa_video"> Buen estado<br>
+            <input type="radio" name="placa_video"> Estado normal<br>
+            <input type="radio" name="placa_video"> Mal estado<br>
+            <input type="radio" name="placa_video"> Estado crítico<br>
+            <label>Información adicional sobre la placa de video</label><br>
+            <textarea rows="4"></textarea>
+
+            <h2>Periféricos</h2>
+            <input type="radio" name="perifericos"> Buen estado<br>
+            <input type="radio" name="perifericos"> Estado normal<br>
+            <input type="radio" name="perifericos"> Mal estado<br>
+            <input type="radio" name="perifericos"> Estado crítico<br>
+            <label>Información adicional sobre los periféricos</label><br>
+            <textarea rows="4"></textarea>
+
+            <h2>Disquetera</h2>
+            <input type="radio" name="disquetera"> Buen estado<br>
+            <input type="radio" name="disquetera"> Estado normal<br>
+            <input type="radio" name="disquetera"> Mal estado<br>
+            <input type="radio" name="disquetera"> Estado crítico<br>
+            <label>Información adicional sobre la disquetera</label><br>
+            <textarea rows="4"></textarea>
+        </section>
+
+
+        <section>
+            <h1>Fuente de Alimentación</h1>
+
+            <h2>Fuente</h2>
+            <input type="radio" name="fuente"> Buen estado<br>
+            <input type="radio" name="fuente"> Estado normal<br>
+            <input type="radio" name="fuente"> Mal estado<br>
+            <input type="radio" name="fuente"> Estado crítico<br>
+            <label>Información adicional sobre la fuente</label><br>
+            <textarea rows="4"></textarea>
+        </section>
+
+
+        <section>
+            <button type="submit">Enviar Relevamiento</button>
+            <button type="reset">Limpiar Formulario</button>
+        </section>
+
+    </form>
+
+</body>
+</html>
+```
+
+</html>
+</body>
+</html>
